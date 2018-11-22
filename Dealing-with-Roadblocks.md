@@ -29,3 +29,16 @@ as ​ **‘The Turning Point’** ​ in our journey of crafting a solution. Te
 look into certain tools and open-source projects that can help us in building
 the app we designed. He mentioned that the Telegram API and Open Data Kit
 tools could help us in building the project.
+
+
+### Find more about our Project, our Journey, and us on the links below.
+
+#### [SRISTI Sanshodh Collect](https://github.com/ajwad-shaikh/SRISTI-Sanshodh-Collect/wiki/SRISTI-Sanshodh-Collect)
+
+#### [The Problem](https://github.com/ajwad-shaikh/SRISTI-Sanshodh-Collect/wiki/The-Problem)
+
+#### [How 'Sanshodh' Began...](https://github.com/ajwad-shaikh/SRISTI-Sanshodh-Collect/wiki/How-'Sanshodh'-Began...)
+
+#### [App Development](https://github.com/ajwad-shaikh/SRISTI-Sanshodh-Collect/wiki/App-Development)
+
+#### [Links and Acknowledgements](https://github.com/ajwad-shaikh/SRISTI-Sanshodh-Collect/wiki/Links-and-Acknowledgements)
