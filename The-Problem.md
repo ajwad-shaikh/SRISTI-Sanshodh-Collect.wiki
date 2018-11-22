@@ -26,3 +26,16 @@ interface that can handle, process, and export a considerable load of incoming
 data including pictures, video, or even audio files that conform to the
 current data collection and processing methodologies at SRISTI/NIF.
 ```
+
+### Find more about our Project, our Journey, and us on the links below.
+
+#### [SRISTI Sanshodh Collect](https://github.com/ajwad-shaikh/SRISTI-Sanshodh-Collect/wiki/SRISTI-Sanshodh-Collect)
+
+#### [Dealing With Roadblocks](https://github.com/ajwad-shaikh/SRISTI-Sanshodh-Collect/wiki/Dealing-with-Roadblocks)
+
+#### [How 'Sanshodh' Began...](https://github.com/ajwad-shaikh/SRISTI-Sanshodh-Collect/wiki/How-'Sanshodh'-Began...)
+
+#### [App Development](https://github.com/ajwad-shaikh/SRISTI-Sanshodh-Collect/wiki/App-Development)
+
+#### [Links and Acknowledgements](https://github.com/ajwad-shaikh/SRISTI-Sanshodh-Collect/wiki/Links-and-Acknowledgements)
+
