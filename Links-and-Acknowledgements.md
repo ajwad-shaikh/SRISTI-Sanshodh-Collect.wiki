@@ -46,3 +46,17 @@ SRISTI, NIF and Grambharti who have worked to make Summer School possible.
 
 Apart from the names above, we owe immense thanks to every other staff from 
 SRISTI, NIF and Grambharti who have worked to make Summer School possible.
+
+### Find more about our Project, our Journey, and us on the links below.
+
+#### [SRISTI Sanshodh Collect](https://github.com/ajwad-shaikh/SRISTI-Sanshodh-Collect/wiki/SRISTI-Sanshodh-Collect)
+
+#### [The Problem](https://github.com/ajwad-shaikh/SRISTI-Sanshodh-Collect/wiki/The-Problem)
+
+#### [Dealing With Roadblocks](https://github.com/ajwad-shaikh/SRISTI-Sanshodh-Collect/wiki/Dealing-with-Roadblocks)
+
+#### [How 'Sanshodh' Began...](https://github.com/ajwad-shaikh/SRISTI-Sanshodh-Collect/wiki/How-'Sanshodh'-Began...)
+
+#### [App Development](https://github.com/ajwad-shaikh/SRISTI-Sanshodh-Collect/wiki/App-Development)
+
+
