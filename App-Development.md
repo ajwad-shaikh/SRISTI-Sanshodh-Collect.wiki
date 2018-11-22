@@ -48,3 +48,18 @@ cultivated. Analogous to how Google names Android Versions over desserts. Our
 first build that we released on May 30, 2018 was called the ‘areca’ build. We
 are still working on the master branch and plan on releasing a much more
 stable and upgraded ‘barley’ build before the end of Summer School.
+
+
+
+### Find more about our Project, our Journey, and us on the links below.
+
+#### [SRISTI Sanshodh Collect](https://github.com/ajwad-shaikh/SRISTI-Sanshodh-Collect/wiki/SRISTI-Sanshodh-Collect)
+
+#### [The Problem](https://github.com/ajwad-shaikh/SRISTI-Sanshodh-Collect/wiki/The-Problem)
+
+#### [Dealing With Roadblocks](https://github.com/ajwad-shaikh/SRISTI-Sanshodh-Collect/wiki/Dealing-with-Roadblocks)
+
+#### [How 'Sanshodh' Began...](https://github.com/ajwad-shaikh/SRISTI-Sanshodh-Collect/wiki/How-'Sanshodh'-Began...)
+
+#### [Links and Acknowledgements](https://github.com/ajwad-shaikh/SRISTI-Sanshodh-Collect/wiki/Links-and-Acknowledgements)
+
